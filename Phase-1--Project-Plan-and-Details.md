@@ -12,5 +12,5 @@ Please review the topics and their respective Links:
 
 
 ## R1-2: Wireframe- 
-### _To be implemented on paper/ iPad_
-### _To be implemented on Figma_
+* _To be implemented on paper/ iPad_
+* _To be implemented on Figma_
