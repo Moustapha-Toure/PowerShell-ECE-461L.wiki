@@ -1,12 +1,12 @@
-Welcome to the PowerShell-ECE-461L wiki!
+# Welcome to the PowerShell-ECE-461L wiki!
 
-Section: 17470
+## Section: 17470
 
-Professor: Abhay Samant
+## Professor: Abhay Samant
 
-TA: Taniya Bhosale
+## TA: Taniya Bhosale
 
-Member Breakdown:
+### Member Breakdown:
 
 _Frontend Focus:_
 Justin Ye,
