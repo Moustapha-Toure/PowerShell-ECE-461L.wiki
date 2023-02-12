@@ -1,4 +1,9 @@
-As this is a learning opportunity for everyone, this page is to document parts of the project that could be nice for everyone to see. Additionally, could hold helpful shared information
+In case anyone is curious about what others are working on, we can share steps and useful information here. Documenting parts of the project that could be nice for everyone to see. Additionally, could hold helpful shared information, research, and resources.
+
+
+## Creating A React Project
+_To be added_
+
 
 ## Jira Setup
 * [Setup Atlassion](https://drive.google.com/drive/folders/13FpvuAIH9Z_ClKwvGGmY3X9lV7gWaqJb?usp=share_link)
@@ -7,8 +12,14 @@ As this is a learning opportunity for everyone, this page is to document parts o
 ## Slack Setup
 * [Setup Slack](https://drive.google.com/drive/folders/1LR8m940FGj-AU2XOSnKu9dQshOD2n3vF?usp=share_link)
 
-## Creating A React Project
-_To be added_
+
+## GitHub Setup
+* [GitHub Folder](https://drive.google.com/drive/folders/1tIt7JQQ1HoLicypDvRb1EmbGc8vl86s2?usp=share_link)
+
+
+## Figma Design
+* [Figma Folder](https://drive.google.com/drive/folders/1akFa1e-BHjicbS6O976ZAbzWF_Te6AJf?usp=share_link)
+
 
 ## Possible Helpful Links
 * [Project Setup Details](https://drive.google.com/drive/folders/1dKtiPNwiEW_N37cDQxpNod1Qe1hXP9MN?usp=share_link)
