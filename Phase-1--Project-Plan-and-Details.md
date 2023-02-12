@@ -12,5 +12,5 @@ Please review the topics and their respective Links:
 
 
 ## R1-2: Wireframe- 
-* _To be implemented on paper/ iPad_
-* _To be implemented on Figma_
+* [Clean Wireframe](https://drive.google.com/file/d/1du4TXIHk_3InVO57pV4OgJoSyDB0lgbH/view?usp=share_link)
+* [Marked Wireframe](https://drive.google.com/file/d/1OC9TnfY5G-uilG24xtcZSoUThCh3LFCJ/view?usp=share_link)
