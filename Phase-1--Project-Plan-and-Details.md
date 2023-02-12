@@ -7,7 +7,7 @@ Please review the topics and their respective Links:
 
 ## R1-2: Task Management- 
 * [Jira Software](https://powershell-ece-461l.atlassian.net/jira/software/projects/POW/boards/1)
-* _Slack for communication_
+* [Slack Communication](https://drive.google.com/drive/folders/1LR8m940FGj-AU2XOSnKu9dQshOD2n3vF?usp=share_link)
 
 
 
