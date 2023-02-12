@@ -5,8 +5,8 @@ In case anyone is curious about what others are working on, we can share steps a
 _To be added_
 
 
-## Jira Setup
-* [Setup Atlassion](https://drive.google.com/drive/folders/13FpvuAIH9Z_ClKwvGGmY3X9lV7gWaqJb?usp=share_link)
+## Atlassian Setup
+* [Setup Jira/Confluence](https://drive.google.com/drive/folders/13FpvuAIH9Z_ClKwvGGmY3X9lV7gWaqJb?usp=share_link)
 
 
 ## Slack Setup
