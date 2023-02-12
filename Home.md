@@ -8,13 +8,13 @@
 
 ### Member Breakdown:
 
-_Frontend Focus:_
+**_Frontend Focus:_**
 Justin Ye,
 Moustapha Toure,
 
-_Connectivity Focus:_
+**_Connectivity Focus:_**
 Rifah Tasnim
 
-_Backend Focus:_
+**_Backend Focus:_**
 Paul Clauss,
 Ethan Blumenfeld
