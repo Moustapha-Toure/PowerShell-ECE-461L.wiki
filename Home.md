@@ -10,7 +10,7 @@
 
 **_Frontend Focus:_**
 Justin Ye,
-Moustapha Toure,
+Moustapha Toure
 
 **_Connectivity Focus:_**
 Rifah Tasnim
