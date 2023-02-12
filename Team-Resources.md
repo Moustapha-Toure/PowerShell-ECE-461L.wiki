@@ -1,11 +1,11 @@
 As this is a learning opportunity for everyone, this page is to document parts of the project that could be nice for everyone to see. Additionally, could hold helpful shared information
 
 ## Jira Setup
-* [Setting Up Atlassian](https://drive.google.com/drive/folders/13FpvuAIH9Z_ClKwvGGmY3X9lV7gWaqJb?usp=share_l
+* [Setup Atlassion](https://drive.google.com/drive/folders/13FpvuAIH9Z_ClKwvGGmY3X9lV7gWaqJb?usp=share_link)
 
 
 ## Slack Setup
-* [Setting Up Slack](https://drive.google.com/drive/folders/1LR8m940FGj-AU2XOSnKu9dQshOD2n3vF?usp=share_link)
+* [Setup Slack](https://drive.google.com/drive/folders/1LR8m940FGj-AU2XOSnKu9dQshOD2n3vF?usp=share_link)
 
 ## Creating A React Project
 _To be added_
