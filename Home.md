@@ -6,10 +6,15 @@ Professor: Abhay Samant
 
 TA: Taniya Bhosale
 
-Members:
+Member Breakdown:
 
-Moustapha Toure,
-Paul Clauss,
+_Frontend Focus:_
 Justin Ye,
-Ethan Blumenfeld,
-Rifah Tasnim,
+Moustapha Toure,
+
+_Connectivity Focus:_
+Rifah Tasnim
+
+_Backend Focus:_
+Paul Clauss,
+Ethan Blumenfeld
