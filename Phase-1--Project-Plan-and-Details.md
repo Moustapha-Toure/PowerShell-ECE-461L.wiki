@@ -6,7 +6,7 @@ Please review the topics and their respective Links:
 
 
 ## R1-2: Task Management- 
-* [Jira Software](https://powershell-ece-461l.atlassian.net/jira/software/projects/POW/boards/1)
+* [Jira Software](https://powershell-ece-461l.atlassian.net/jira/software/projects/POW/boards/1) [Sprint Board](https://drive.google.com/file/d/1vdwuZbgsgI5__ncxA7Ql5tr64JtldoEt/view?usp=share_link) [Filled Backlog](https://drive.google.com/file/d/1rM7U-ge6t2KeA-FT9HT2T7rXBI43Bl3O/view?usp=share_link)
 * [Slack Communication](https://drive.google.com/drive/folders/1LR8m940FGj-AU2XOSnKu9dQshOD2n3vF?usp=share_link)
 
 
