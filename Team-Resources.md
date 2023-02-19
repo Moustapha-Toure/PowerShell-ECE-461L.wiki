@@ -33,7 +33,7 @@ _To be added_
 ### JavaScript Resources
 
 ### JSX Resources
-
+* Add the Snippets Extension on Vscode so you can use "rafce" when making a new component
 
 ### Other Resources
 * [Project Setup Details](https://drive.google.com/drive/folders/1dKtiPNwiEW_N37cDQxpNod1Qe1hXP9MN?usp=share_link)
