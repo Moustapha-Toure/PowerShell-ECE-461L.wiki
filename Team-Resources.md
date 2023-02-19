@@ -24,18 +24,18 @@ _To be added_
 
 ## Possible Helpful Links
 
-# CSS Resources
+### CSS Resources
 * [CSS Colors](https://www.w3schools.com/cssref/css_colors.php)
 * [Color Picker](https://www.w3schools.com/colors/colors_picker.asp?colorhex=4B0082)
 
-# HTML Resources
+### HTML Resources
 
-# JavaScript Resources
+### JavaScript Resources
 
-# JSX Resources
+### JSX Resources
 
 
-# Other Resources
+### Other Resources
 * [Project Setup Details](https://drive.google.com/drive/folders/1dKtiPNwiEW_N37cDQxpNod1Qe1hXP9MN?usp=share_link)
 * [MongoDB Site](https://www.mongodb.com/what-is-mongodb)
 * [Using MongoDB For Full Stack](https://www.youtube.com/watch?v=R81g-2r6ynM)
