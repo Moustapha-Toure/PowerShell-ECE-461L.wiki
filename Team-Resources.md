@@ -36,6 +36,7 @@ _To be added_
 * Add the [HTML Snippets](https://marketplace.visualstudio.com/items?itemName=abusaidm.html-snippets) Extension on Vscode so you can use "rafce" when making a new component
 
 ### Other Resources
+* [Connecting local to remote](https://docs.github.com/en/get-started/importing-your-projects-to-github/importing-source-code-to-github/adding-locally-hosted-code-to-github)
 * [Project Setup Details](https://drive.google.com/drive/folders/1dKtiPNwiEW_N37cDQxpNod1Qe1hXP9MN?usp=share_link)
 * [MongoDB Site](https://www.mongodb.com/what-is-mongodb)
 * [Using MongoDB For Full Stack](https://www.youtube.com/watch?v=R81g-2r6ynM)
