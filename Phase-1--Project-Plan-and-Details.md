@@ -14,4 +14,4 @@ Please review the topics and their respective Links:
 ## R1-2: Wireframe- 
 * [Clean Wireframe](https://drive.google.com/file/d/1du4TXIHk_3InVO57pV4OgJoSyDB0lgbH/view?usp=share_link)
 * [Marked Wireframe](https://drive.google.com/file/d/1OC9TnfY5G-uilG24xtcZSoUThCh3LFCJ/view?usp=share_link)
-* [Wireframe Prototype](https://www.figma.com/proto/QbxdFrEyKyPWv7w7I2KbYr/PowerShell-Wireframe?page-id=701%3A16&node-id=701%3A17&viewport=269%2C363%2C0.09&scaling=min-zoom&starting-point-node-id=701%3A17)
+* [Wireframe Prototype](https://www.figma.com/proto/QbxdFrEyKyPWv7w7I2KbYr/PowerShell-Wireframe?page-id=701%3A16&node-id=701-17&viewport=31%2C684%2C0.15&scaling=min-zoom&starting-point-node-id=701%3A17)
